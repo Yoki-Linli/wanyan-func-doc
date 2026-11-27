@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="功能进展文档">
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="#1b2330"/>
+  <rect x="14" y="9" width="30" height="46" rx="4" fill="#253244" stroke="#4f6b8f" stroke-width="1.5"/>
+  <line x1="19" y1="19" x2="39" y2="19" stroke="#7fa3cc" stroke-width="2"/>
+  <line x1="19" y1="27" x2="39" y2="27" stroke="#5b7597" stroke-width="1.6"/>
+  <line x1="19" y1="34" x2="34" y2="34" stroke="#5b7597" stroke-width="1.6"/>
+  <line x1="19" y1="41" x2="37" y2="41" stroke="#5b7597" stroke-width="1.6"/>
+  <circle cx="46" cy="45" r="12" fill="#2f7d5b" stroke="#63d19a" stroke-width="1.5"/>
+  <path d="M40.5 45.2 L44.2 48.9 L51.5 41.2" fill="none" stroke="#d7ffe9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

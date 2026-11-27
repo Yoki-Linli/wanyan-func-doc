@@ -1,0 +1,5 @@
+# DSH bundle profile patch.
+- insert:
+    - id: wanyan-func-doc
+      name: "dsh-wanyan-func-doc"
+      config: {}

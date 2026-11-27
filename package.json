@@ -1,0 +1,23 @@
+{
+  "name": "dsh-wanyan-func-doc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "功能进展文档：新项目自动建文档，每轮结束自动记录完成了哪些功能、完成了哪些内容、完善了什么功能。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
